@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yovany Calderón | Portafolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;600;700&family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- CANVAS BACKGROUND -->
+  <canvas id="bg"></canvas>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <a href="#inicio" class="nav-logo">YC<span class="blink">_</span></a>
+    <ul class="nav-links">
+      <li><a href="#sobre-mi" data-num="01">Sobre mí</a></li>
+      <li><a href="#proyectos" data-num="02">Proyectos</a></li>
+      <li><a href="#skills" data-num="03">Skills</a></li>
+      <li><a href="#educacion" data-num="04">Educación</a></li>
+      <li><a href="#contacto" data-num="05">Contacto</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#sobre-mi" class="mobile-link">01 — Sobre mí</a></li>
+      <li><a href="#proyectos" class="mobile-link">02 — Proyectos</a></li>
+      <li><a href="#skills" class="mobile-link">03 — Skills</a></li>
+      <li><a href="#educacion" class="mobile-link">04 — Educación</a></li>
+      <li><a href="#contacto" class="mobile-link">05 — Contacto</a></li>
+    </ul>
+  </div>
+
+  <!-- ── HERO ── -->
+  <section id="inicio" class="hero">
+    <div class="hero-inner">
+      <p class="hero-tag reveal">// Buscando pasantías · Disponible 2026</p>
+      <h1 class="hero-title reveal delay-1">
+        Yovany<br><span class="accent">Calderón</span>
+      </h1>
+      <p class="hero-sub reveal delay-2">Mecatrónica · IA · Robótica</p>
+      <p class="hero-quote reveal delay-3">
+        "Sin tronos ni gloria, solo haciendo hitos<br>que cambiarán la historia."
+      </p>
+      <div class="hero-actions reveal delay-4">
+        <a href="#proyectos" class="btn-primary">Ver proyectos</a>
+        <a href="#contacto" class="btn-ghost">Contactar</a>
+      </div>
+    </div>
+    <div class="hero-code reveal delay-3">
+      <div class="code-block">
+        <span class="code-line"><span class="kw">const</span> yovany = {</span>
+        <span class="code-line">  <span class="key">rol</span>: <span class="str">"Ing. Mecatrónica (en formación)"</span>,</span>
+        <span class="code-line">  <span class="key">enfoque</span>: [<span class="str">"IA"</span>, <span class="str">"Robótica"</span>, <span class="str">"Automatización"</span>],</span>
+        <span class="code-line">  <span class="key">estado</span>: <span class="str">"construyendo el futuro 🚀"</span>,</span>
+        <span class="code-line">  <span class="key">disponible</span>: <span class="bool">true</span></span>
+        <span class="code-line">};</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SOBRE MÍ ── -->
+  <section id="sobre-mi" class="section">
+    <div class="section-header">
+      <span class="section-num">01</span>
+      <h2>Sobre mí</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>Soy Yovany Calderón, apasionado por la intersección entre el mundo físico y el digital. Antes de entrar formalmente a la carrera de Mecatrónica, ya estoy construyendo robots, entrenando modelos de IA y automatizando sistemas.</p>
+        <p>Creo que el conocimiento no espera títulos. Aprendo haciendo, fallo rápido y itero más rápido. Cada proyecto es un hito en mi camino.</p>
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-num">3+</span>
+            <span class="stat-label">Proyectos activos</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">∞</span>
+            <span class="stat-label">Curiosidad</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">2026</span>
+            <span class="stat-label">Disponible</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-terminal reveal delay-1">
+        <div class="terminal-bar">
+          <span class="t-dot red"></span>
+          <span class="t-dot yellow"></span>
+          <span class="t-dot green"></span>
+          <span class="t-title">yovany@terminal ~</span>
+        </div>
+        <div class="terminal-body">
+          <p><span class="prompt">$</span> whoami</p>
+          <p class="t-out">Yovany Calderón — Ing. en formación</p>
+          <p><span class="prompt">$</span> cat intereses.txt</p>
+          <p class="t-out">→ Inteligencia Artificial</p>
+          <p class="t-out">→ Robótica autónoma</p>
+          <p class="t-out">→ Sistemas embebidos</p>
+          <p class="t-out">→ Automatización industrial</p>
+          <p><span class="prompt">$</span> echo $ESTADO</p>
+          <p class="t-out accent-text">Listo para pasantías ✓</p>
+          <p class="t-cursor"><span class="prompt">$</span> <span class="blink">█</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROYECTOS ── -->
+  <section id="proyectos" class="section section-alt">
+    <div class="section-header">
+      <span class="section-num">02</span>
+      <h2>Proyectos</h2>
+    </div>
+    <p class="section-desc">Todos en desarrollo activo — ingeniería real, no ejercicios académicos.</p>
+    <div class="projects-grid">
+
+      <div class="project-card reveal">
+        <div class="project-top">
+          <span class="project-icon">🤖</span>
+          <span class="project-status in-progress">En progreso</span>
+        </div>
+        <h3>Robot Autónomo</h3>
+        <p>Sistema de navegación con sensores ultrasónicos HC-SR04, toma de decisiones en tiempo real y evasión de obstáculos inteligente.</p>
+        <div class="project-tags">
+          <span>Arduino</span><span>C++</span><span>Ultrasonido</span>
+        </div>
+      </div>
+
+      <div class="project-card reveal delay-1">
+        <div class="project-top">
+          <span class="project-icon">🧠</span>
+          <span class="project-status in-progress">En progreso</span>
+        </div>
+        <h3>IA Local</h3>
+        <p>Modelo de inteligencia artificial ejecutándose completamente offline en hardware de recursos limitados. Sin cloud, sin latencia.</p>
+        <div class="project-tags">
+          <span>Python</span><span>TensorFlow Lite</span><span>Raspberry Pi</span>
+        </div>
+      </div>
+
+      <div class="project-card reveal delay-2">
+        <div class="project-top">
+          <span class="project-icon">⚙️</span>
+          <span class="project-status in-progress">En progreso</span>
+        </div>
+        <h3>Automatización</h3>
+        <p>Control de sistemas con Arduino, sensores de temperatura, humedad y lógica programable para ambientes industriales.</p>
+        <div class="project-tags">
+          <span>Arduino</span><span>Sensores</span><span>Control PID</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── SKILLS ── -->
+  <section id="skills" class="section">
+    <div class="section-header">
+      <span class="section-num">03</span>
+      <h2>Skills</h2>
+    </div>
+    <div class="skills-wrapper">
+      <div class="skill-group reveal">
+        <h4>Hardware & Electrónica</h4>
+        <div class="skill-list">
+          <div class="skill-item"><span class="skill-name">Arduino</span><div class="skill-bar"><div class="skill-fill" style="--w:88%"></div></div></div>
+          <div class="skill-item"><span class="skill-name">Raspberry Pi</span><div class="skill-bar"><div class="skill-fill" style="--w:72%"></div></div></div>
+          <div class="skill-item"><span class="skill-name">Electrónica básica</span><div class="skill-bar"><div class="skill-fill" style="--w:80%"></div></div></div>
+          <div class="skill-item"><span class="skill-name">Sensores & actuadores</span><div class="skill-bar"><div class="skill-fill" style="--w:75%"></div></div></div>
+        </div>
+      </div>
+      <div class="skill-group reveal delay-1">
+        <h4>Software & IA</h4>
+        <div class="skill-list">
+          <div class="skill-item"><span class="skill-name">Python</span><div class="skill-bar"><div class="skill-fill" style="--w:82%"></div></div></div>
+          <div class="skill-item"><span class="skill-name">C / C++</span><div class="skill-bar"><div class="skill-fill" style="--w:70%"></div></div></div>
+          <div class="skill-item"><span class="skill-name">Machine Learning</span><div class="skill-bar"><div class="skill-fill" style="--w:60%"></div></div></div>
+          <div class="skill-item"><span class="skill-name">Linux</span><div class="skill-bar"><div class="skill-fill" style="--w:68%"></div></div></div>
+        </div>
+      </div>
+      <div class="skill-group reveal delay-2">
+        <h4>Diseño & Modelado</h4>
+        <div class="skill-list">
+          <div class="skill-item"><span class="skill-name">SolidWorks</span><div class="skill-bar"><div class="skill-fill" style="--w:55%"></div></div></div>
+          <div class="skill-item"><span class="skill-name">Robótica</span><div class="skill-bar"><div class="skill-fill" style="--w:70%"></div></div></div>
+          <div class="skill-item"><span class="skill-name">Git / GitHub</span><div class="skill-bar"><div class="skill-fill" style="--w:65%"></div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EDUCACIÓN ── -->
+  <section id="educacion" class="section section-alt">
+    <div class="section-header">
+      <span class="section-num">04</span>
+      <h2>Educación</h2>
+    </div>
+    <div class="timeline reveal">
+      <div class="timeline-item active">
+        <div class="tl-dot"></div>
+        <div class="tl-content">
+          <span class="tl-year">2028     →</span>
+          <h3>Ingeniería Mecatrónica</h3>
+          <p>Próximamente — proceso de ingreso en curso</p>
+          <span class="tl-badge">Próximo paso</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="tl-dot"></div>
+        <div class="tl-content">
+          <span class="tl-year">2020 – Presente</span>
+          <h3>Autoaprendizaje Técnico</h3>
+          <p>Robótica, IA, sistemas embebidos, programación. Aprendizaje autodidacta con proyectos reales como validación.</p>
+          <span class="tl-badge ongoing">En curso</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="tl-dot"></div>
+        <div class="tl-content">
+          <span class="tl-year">2026</span>
+          <h3>Bachillerato</h3>
+          <p>Formación secundaria completada. Base en ciencias exactas y tecnología.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACTO ── -->
+  <section id="contacto" class="section">
+    <div class="section-header">
+      <span class="section-num">05</span>
+      <h2>Contacto</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <p class="contact-lead">¿Tienes un proyecto, pasantía o simplemente quieres hablar de tecnología? Escríbeme.</p>
+        <div class="social-links">
+          <a href="https://github.com/yovanycalderondev-lab" target="_blank" class="social-link">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            GitHub
+          </a>
+          <a href="https://instagram.com/yovany_calderon_" target="_blank" class="social-link">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+            Instagram
+          </a>
+          <a href="mailto:yovany.calderon.dev@gmail.com" class="social-link">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            yovany.calderon.dev@gmail.com
+          </a>
+        </div>
+      </div>
+      <div class="contact-form reveal delay-1">
+        <form id="contactForm">
+          <div class="form-group">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" placeholder="Tu nombre" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="tu@email.com" required>
+          </div>
+          <div class="form-group">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" placeholder="Cuéntame sobre el proyecto o pasantía..." required></textarea>
+          </div>
+          <button type="submit" class="btn-submit">
+            <span class="btn-text">Enviar mensaje</span>
+            <span class="btn-icon">→</span>
+          </button>
+          <p class="form-success" id="formSuccess">✓ Mensaje enviado. Te respondo pronto.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <span class="footer-logo">YC_</span>
+      <p>Diseñado y construido por Yovany Calderón · 2026</p>
+      <p class="footer-quote">"Sin tronos ni gloria."</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
